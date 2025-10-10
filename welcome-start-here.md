@@ -16,6 +16,7 @@ Your hub for accessing Plex and other self-hosted services. This server helps us
 
 ## ℹ️ Support & Information Channels
 
+- **❓ #help** - Get help with any issues or questions
 - **💡 #setup-tips** - Guides for setting up Plex and other services (see our **[New to Plex Guide](new-to-plex)**)
 - **📊 #server-status** - Current server status and performance
 - **🚨 #outages-and-maintenance** - Scheduled downtime and issue reports
@@ -33,13 +34,13 @@ Plex access will be shared with you directly - check your email for invites!
 1. Check **#requests** or our **[Request Guide](requests)** to learn how to request content
 2. Visit **#setup-tips** or our **[New to Plex Guide](new-to-plex)** for help setting up Plex
 3. Watch **#recently-added** to see new content as it's added
-4. Use **#general-chat** for questions, recommendations, or just to chat about what you're watching
+4. Use **#help** for any questions or issues
 
 ## 💬 Community Guidelines
 
 - Be respectful when requesting content
 - Check if content already exists before requesting
-- Report any issues in the right channels
+- Report any issues in **#help**
 - Have fun and enjoy!
 
 ---

@@ -32,7 +32,7 @@ Check **#request-status** for updates on your specific request.
 - **Be specific with titles** - Include the year if there are multiple movies with the same name
 - **TV shows** - You'll be prompted to select which season(s) you want
 - **Already requested?** - Check **#request-status** first to avoid duplicates
-- **Can't find it?** - Ask in **#general-chat** for help
+- **Can't find it?** - Ask in **#help** for assistance
 
 ## ⚠️ Please Be Respectful
 
@@ -46,7 +46,7 @@ Storage is expensive! Please be mindful of what you request:
 ## ❓ Need Help?
 
 If you're having trouble with requests:
-- Ask in **#general-chat**
+- Ask in **#help**
 - Check **#setup-tips** for common solutions
 - Look at the **#request-status** channel for your request updates
 

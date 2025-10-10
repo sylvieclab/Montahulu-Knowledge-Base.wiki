@@ -33,8 +33,8 @@ New to Plex? Start here:
 
 ## 💬 Need Help?
 
-- Check the Discord **#setup-tips** channel
-- Ask in **#general-chat**
+- Ask in the Discord **#help** channel
+- Check **#setup-tips** for guides
 - Look through the guides in this wiki
 
 ## 🛠️ About This Wiki
