@@ -8,7 +8,7 @@ Plex is a streaming platform that lets you watch movies and TV shows from our se
 
 ## 🔗 Getting Started
 
-Follow these steps to accept your invitation and start watching:
+Here's how to accept your invitation and start watching:
 
 1. Create a free Plex account at [plex.tv](https://www.plex.tv)
 2. Wait for your invitation email from Montahulu+
@@ -19,7 +19,7 @@ Follow these steps to accept your invitation and start watching:
 
 ## 📱 Supported Devices
 
-Plex works on virtually any device:
+Plex works on pretty much any device:
 
 - Smart TVs (Samsung, LG, Roku, etc.)
 - Streaming devices (Apple TV, Fire TV, Chromecast)
@@ -46,7 +46,7 @@ Make it easier to find Montahulu+ content by pinning our libraries to your sideb
 
 ## Why Pin Libraries?
 
-By default, Plex shows all available content, including Plex's own free streaming libraries. Pinning Montahulu+ libraries ensures our shared content appears prominently on your home screen.
+By default, Plex shows all available content, including Plex's own free streaming libraries. Pinning Montahulu+ libraries puts our shared content right at the top of your home screen.
 
 ## 📍 Step-by-Step Guide
 
@@ -80,7 +80,7 @@ For step-by-step screenshots, visit:
 
 ---
 
-# 🔒 Recommended Privacy Settings
+# 🔒 Privacy Settings Worth Knowing About
 
 Plex has several privacy features that are enabled by default. Here's how to protect your viewing activity and control what data you share.
 
@@ -126,7 +126,7 @@ Plex has several privacy features that are enabled by default. Here's how to pro
 
 **Learn more about your data:**
 - [Plex Privacy Policy & Your Rights](https://www.plex.tv/about/privacy-legal/#plex-your-privacy-rights)
-- Understand what data Plex collects and your rights
+- See what data Plex collects and your rights
 
 ## 6️⃣ U.S. Users: Opt Out of Ad Partners
 
@@ -139,10 +139,10 @@ Plex has several privacy features that are enabled by default. Here's how to pro
 ## ℹ️ Important Notes
 
 - These settings are **optional** but recommended for privacy
-- Settings may need to be configured in multiple locations
+- Settings may need to be changed in multiple locations
 - Changes may take effect immediately or within 24 hours
 
-For complete details, visit: [Media Clients Wiki - Disable Discover Together](https://mediaclients.wiki/en/Plex/Disable-Discover-Together)
+For more details, visit: [Media Clients Wiki - Disable Discover Together](https://mediaclients.wiki/en/Plex/Disable-Discover-Together)
 
 ---
 

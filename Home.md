@@ -1,16 +1,16 @@
 # Welcome to the Montahulu+ Knowledge Base
 
-Your comprehensive guide to using the Montahulu+ Plex media server and Discord community.
+Your guide to using the Montahulu+ Plex media server and Discord community.
 
 ## 🎬 What is Montahulu+?
 
-Montahulu+ is a locally hosted Plex media server shared with family and friends. This wiki provides all the information you need to get started, request content, and troubleshoot common issues.
+Montahulu+ is a locally hosted Plex media server shared with family and friends. This wiki has all the info you need to get started, request content, and fix common issues.
 
 ## 📖 Getting Started
 
 New to Plex? Start here:
 
-- **[New to Plex Guide](new-to-plex)** - Everything you need to know to set up and start streaming
+- **[New to Plex Guide](new-to-plex)** - Everything you need to set up and start streaming
 
 ## 📚 Guides & Documentation
 
@@ -26,18 +26,18 @@ New to Plex? Start here:
 ## 🔗 Quick Links
 
 - [Plex Web App](https://app.plex.tv)
-- [Media Clients Wiki](https://mediaclients.wiki) - Optimal settings for all devices
+- [Media Clients Wiki](https://mediaclients.wiki) - Best settings for all devices
 - [Plex Support](https://support.plex.tv) - Official documentation
 
 ## 💬 Need Help?
 
 - Check the Discord **#setup-tips** channel
 - Ask in **#general-chat**
-- Review the guides in this wiki
+- Look through the guides in this wiki
 
 ## 🛠️ About This Wiki
 
-This knowledge base is maintained in a GitHub repository. All content is available in both Discord-friendly JSON format and markdown for easy reading.
+This knowledge base lives in a GitHub repository. All content is available in both Discord-friendly JSON format and markdown for easy reading.
 
 ---
 

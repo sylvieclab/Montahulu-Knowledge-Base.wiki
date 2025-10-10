@@ -1,6 +1,6 @@
 # How to Request Media
 
-Use our Discord bot commands to request movies and TV shows. Your requests will be automatically processed and added to the Plex library!
+Use our Discord bot commands to request movies and TV shows. Your requests will be automatically downloaded and added to the Plex library!
 
 ## 📺 Request Commands
 
@@ -9,15 +9,15 @@ There are two simple commands for requesting content:
 **`/request sd-hd-movie title`** - Request a movie by title  
 **`/request sd-hd-tv title`** - Request a TV show by title
 
-Simply type the command and enter the movie or show name!
+Just type the command and enter the movie or show name!
 
 ## 📋 Request Process
 
 Here's what happens when you submit a request:
 
 1. Submit your request using one of the commands above
-2. The request will begin downloading automatically
-3. You'll receive a ping in **#request-status** when it's ready
+2. The request will start downloading automatically
+3. You'll get pinged in **#request-status** when it's ready
 4. Once Plex picks it up, you'll see it in **#recently-added**
 5. Start watching on Plex!
 
@@ -45,10 +45,10 @@ Storage is expensive! Please be mindful of what you request:
 
 ## ❓ Need Help?
 
-If you have issues with requests or need assistance:
+If you're having trouble with requests:
 - Ask in **#general-chat**
 - Check **#setup-tips** for common solutions
-- Review the **#request-status** channel for your request updates
+- Look at the **#request-status** channel for your request updates
 
 ---
 

@@ -32,15 +32,15 @@ Plex access will be shared with you directly - check your email for invites!
 
 1. Check **#requests** or our **[Request Guide](requests)** to learn how to request content
 2. Visit **#setup-tips** or our **[New to Plex Guide](new-to-plex)** for help setting up Plex
-3. Watch **#recently-added** to see new content as it arrives
+3. Watch **#recently-added** to see new content as it's added
 4. Use **#general-chat** for questions, recommendations, or just to chat about what you're watching
 
 ## 💬 Community Guidelines
 
-- Be respectful and considerate when requesting content
+- Be respectful when requesting content
 - Check if content already exists before requesting
-- Report any issues in the appropriate channels
-- Have fun and enjoy the content!
+- Report any issues in the right channels
+- Have fun and enjoy!
 
 ---
 
