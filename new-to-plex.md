@@ -8,14 +8,22 @@ Plex is a streaming platform that lets you watch movies and TV shows from our se
 
 ## 🔗 Getting Started
 
-Here's how to accept your invitation and start watching:
+**If you're new and haven't been invited yet:**
 
 1. Create a free Plex account at [plex.tv](https://www.plex.tv)
-2. Wait for your invitation email from Montahulu+
-3. Log in to [plex.tv](https://www.plex.tv) and click **Open Plex**
-4. Go to **Settings** → **Manage Library Access**
-5. Find the invitation and click the **✓** checkmark to accept
-6. Download the Plex app for your device(s) and sign in
+2. **Send me your Plex account email address** so I can send you an invite
+3. Wait for your invitation email from Montahulu+
+4. Log in to [plex.tv](https://www.plex.tv) and click **Open Plex**
+5. Go to **Settings** → **Manage Library Access**
+6. Find the invitation and click the **✓** checkmark to accept
+7. Download the Plex app for your device(s) and sign in
+
+**If you already received an invitation email:**
+
+1. Log in to [plex.tv](https://www.plex.tv) and click **Open Plex**
+2. Go to **Settings** → **Manage Library Access**
+3. Find the invitation and click the **✓** checkmark to accept
+4. Download the Plex app for your device(s) and sign in
 
 ## 📱 Supported Devices
 

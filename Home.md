@@ -4,7 +4,9 @@ Your guide to using the Montahulu+ Plex media server and Discord community.
 
 ## 🎬 What is Montahulu+?
 
-Montahulu+ is a locally hosted Plex media server shared with family and friends. This wiki has all the info you need to get started, request content, and fix common issues.
+Montahulu+ is a **private** Plex media server shared exclusively with family and friends. This wiki has all the info you need to get started, request content, and fix common issues.
+
+> **⚠️ Important:** This server is for family and friends only. If you've found this wiki and don't personally know me, please respect that invites will not be sent to strangers. Thank you for understanding!
 
 ## 📖 Getting Started
 
