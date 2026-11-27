@@ -27,9 +27,8 @@
 
 ### ⚙️ Setup & Configuration
 
-**[Pin Libraries](new-to-plex#-how-to-pin-montahulu-libraries)**
-
-**[Privacy Settings](new-to-plex#-recommended-privacy-settings)**
+- [Pin Libraries](new-to-plex#-how-to-pin-montahulu-libraries)
+- [Privacy Settings](new-to-plex#-recommended-privacy-settings)
 
 ---
 
@@ -38,3 +37,8 @@
 - [Media Clients Wiki](https://mediaclients.wiki)
 - [Plex Support](https://support.plex.tv)
 - [Plex Web App](https://app.plex.tv)
+
+---
+
+### Administrative
+- [Usenet Service Tracking](Administrative:-Usenet-Services-Tracking)
